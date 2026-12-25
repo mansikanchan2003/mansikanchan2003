@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/mansi-coffee-break.gif" width="312" alt="Mansi taking a coffee break at her coding desk" />
+<img src="mansi-coffee-break.gif" width="312" alt="Mansi taking a coffee break at her coding desk" />
 
 # Mansi Kanchan
 
