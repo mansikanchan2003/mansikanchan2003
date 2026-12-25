@@ -1,67 +1,180 @@
-# Hi there, I'm Mansi 👋  
+<div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=F77DF7&center=true&vCenter=true&width=800&lines=Aspiring+Software+Engineer;Web+Developer+%7C+Android+Developer;React.js+%7C+Node.js+%7C+MongoDB;Python+%7C+AI+%7C+Prompt+Engineering+Enthusiast;Java+%7C+Firebase+%7C+Full+Stack+Enthusiast;Always+Learning+%26+Building)](https://git.io/typing-svg)  
+<img src="assets/mansi-coffee-break.gif" width="312" alt="Mansi taking a coffee break at her coding desk" />
 
----
+# Mansi Kanchan
 
-## 🚀 About Me  
-🎓 I’m **Mansi Kanchan**, a **Computer Science & Engineering student (B.Tech, 2026)** at Invertis University.  
-💻 Passionate about building impactful applications with **Java, React, and Firebase**.  
-📱 Currently working on **PartyLive** – a social event & party management app using Jetpack Compose + Firebase.  
-🌟 Open to jobs, internships and collaborations in **Software Development, Full Stack Development, and Android Apps**.  
+### Software Engineer · AI Automation · Full-Stack Development
 
----
+**I build software, automate workflows, and explore practical applications of AI.**
 
-## 💡 Projects  
-
-| 🧠 Project | 💬 Description | ⚙️ Tech Stack | 🔗 Repo |
-|---|---|---|---|
-🎨 Portfolio | Personal portfolio website — responsive, fast, and easy to extend | React (Vite), HTML/CSS (or Tailwind/CSS modules | [Portfolio](https://github.com/mansikanchan2003/MyPortfolio) |
-| 🧪 **QuizApp** | Create/attempt quizzes, leaderboard, certificates | React (Vite), Firebase, Firestore | [QuizApp](https://github.com/mansikanchan2003/quizz-app) |
-| 🤖 **BuzzBot** | AI chatbot inside a React chat app | React, OpenAI API, Context API | [BuzzBot](https://github.com/mansikanchan2003/buzzbot) |
-| 💬 **BuzzChat** | Real-time chat with auth, profiles, media sharing | Java, Android, Firebase (Auth, Firestore, Storage) | [BuzzChat](https://github.com/mansikanchan2003/BuzzChat2) |
-| 📦 **More Projects** | Explore all my public work | — | [github.com/mansikanchan2003](https://github.com/mansikanchan2003) |
-
----
-
-## 🛠️ Tech Stack  
-
-**Languages:**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  ![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=openjdk&logoColor=white)  ![C++](https://img.shields.io/badge/C++-blue?style=for-the-badge&logo=cplusplus&logoColor=white)  ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)  ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)  ![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript&logoColor=black)  
-
-**AI & Prompt Engineering:**  
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8A2BE2?style=for-the-badge&logo=openai&logoColor=white)  ![AI](https://img.shields.io/badge/Artificial_Intelligence-FF6F00?style=for-the-badge&logo=ai&logoColor=white)  ![Antigravity IDE](https://img.shields.io/badge/Antigravity_IDE-000000?style=for-the-badge&logo=visualstudiocode&logoColor=white)  
-
-**Frameworks & Tools:**  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)  ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=FFD62E)  ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)  ![Android](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)  ![Firebase](https://img.shields.io/badge/Firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black)  ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)  ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)  ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white) 
-
-**Databases:**  
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)  ![Firebase](https://img.shields.io/badge/Firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black)  
-
-**Core Skills:**  
-![AI](https://img.shields.io/badge/AI-FF6F00?style=for-the-badge&logoColor=white)  ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8A2BE2?style=for-the-badge&logoColor=white)  ![DSA](https://img.shields.io/badge/DSA-323330?style=for-the-badge&logo=codeforces&logoColor=white)  ![API Integration](https://img.shields.io/badge/API_Integration-005571?style=for-the-badge&logo=fastapi&logoColor=white)  ![Problem Solving](https://img.shields.io/badge/Problem_Solving-02569B?style=for-the-badge&logo=hackerrank&logoColor=white)  ![Clean Code](https://img.shields.io/badge/Clean_Code-2C2C2C?style=for-the-badge&logo=checkmarx&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mansikanchan2003&show_icons=true&theme=radical&hide_border=true" height="180"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mansikanchan2003&theme=radical&hide_border=true" height="180"/>
+<p>
+  <a href="https://www.linkedin.com/in/mansi-kanchan-7924b0196">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/mansikanchan2003">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 </p>
 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&pause=1100&color=A78BFA&center=true&vCenter=true&width=700&lines=AI+%26+Automation;Python+%7C+FastAPI+%7C+LLM+Workflows;Full-Stack+Development;Prompt+Engineering;Always+Building+%26+Learning)](https://git.io/typing-svg)
+
+</div>
+
+---
+
+## `01 / About Me`
+
+Hey! I'm **Mansi**, a Computer Science & Engineering graduate (July 2026) interested in building useful products at the intersection of **software engineering, AI, and automation**.
+
+- Currently working in **AI automation at Eko**.
+- Interested in agentic workflows, LLM-powered applications, and browser automation.
+- Comfortable moving between backend logic, frontend experiences, APIs, and integrations.
+- I value practical solutions, clean implementation, and learning by building.
+
+---
+
+## `02 / Tech Stack`
+
+<div align="center">
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**AI, Backend & Frameworks**
+
+![AI Automation](https://img.shields.io/badge/AI_Automation-7C3AED?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8B5CF6?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+
+**Platforms & Tools**
+
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=111111)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity_IDE-222222?style=flat-square)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+
+</div>
+
+---
+
+## `03 / Selected Projects`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 AI Resume Matcher</h3>
+      <p>AI-assisted resume screening that compares candidate information with job requirements and returns structured, evidence-based insights for human review.</p>
+      <p><strong>Built with:</strong> Python · FastAPI · Google Gemini</p>
+      <a href="https://github.com/mansikanchan2003/AI-Resume-Matcher">View repository ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 NADIA</h3>
+      <p>Network Analytics, Digital Intelligence & Advertising — a social analytics application for bringing campaign and engagement insights into one workspace.</p>
+      <p><strong>Built with:</strong> React · JavaScript · Analytics</p>
+      <a href="https://github.com/mansikanchan2003/NADIA">View repository ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💬 BuzzChat</h3>
+      <p>Real-time Android chat application with authentication, profile updates, and media-sharing functionality.</p>
+      <p><strong>Built with:</strong> Java · Android · Firebase</p>
+      <a href="https://github.com/mansikanchan2003/BuzzChat2">View repository ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧩 QuizApp</h3>
+      <p>Quiz platform with quiz creation and attempts, user authentication, leaderboard tracking, and certificate generation.</p>
+      <p><strong>Built with:</strong> React · Vite · Firebase</p>
+      <a href="https://github.com/mansikanchan2003/quizz-app">View repository ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>✨ BuzzBot</h3>
+      <p>AI chatbot integrated into a React chat interface, with shared application state and asynchronous API communication.</p>
+      <p><strong>Built with:</strong> React · OpenAI API · Context API</p>
+      <a href="https://github.com/mansikanchan2003/buzzbot">View repository ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎨 My Portfolio</h3>
+      <p>Personal portfolio website showcasing projects, skills, and development work.</p>
+      <p><strong>Built with:</strong> React · Vite · CSS</p>
+      <a href="https://github.com/mansikanchan2003/MyPortfolio">View repository ↗</a>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mansikanchan2003&layout=compact&theme=radical&hide_border=true" height="180"/>
+  <a href="https://github.com/mansikanchan2003?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"/>
+  </a>
 </p>
 
 ---
 
-## 🌐 Connect with Me  
+## `04 / GitHub Analytics`
 
-📧 Email : [kanchan.mansi2003@gmail.com](mailto:kanchan.mansi2003@gmail.com)  
-💼 LinkedIn : [Mansi Kanchan](https://linkedin.com/in/mansi-kanchan-7924b0196)  
-👩‍💻 GitHub : [mansikanchan2003](https://github.com/mansikanchan2003)  
+<div align="center">
+
+<a href="https://github.com/mansikanchan2003">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=mansikanchan2003&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=2DD4BF&text_color=E6EDF3&rank_icon=github" alt="GitHub stats"/>
+</a>
+<a href="https://github.com/mansikanchan2003">
+  <img height="175" src="https://streak-stats.demolab.com?user=mansikanchan2003&hide_border=true&background=0D1117&ring=A78BFA&fire=2DD4BF&currStreakLabel=C4B5FD&sideLabels=E6EDF3&dates=8B949E" alt="GitHub contribution streak"/>
+</a>
+
+<br/>
+
+<a href="https://github.com/mansikanchan2003">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mansikanchan2003&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=C4B5FD&text_color=E6EDF3" alt="Most used languages"/>
+</a>
+
+<br/>
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=mansikanchan2003&bg_color=0D1117&color=C4B5FD&line=2DD4BF&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph"/>
+
+</div>
 
 ---
 
-✨ *Always curious to learn, build, and grow as a developer!*  
+## `05 / Currently Exploring`
+
+- Agentic AI systems and reliable LLM workflows
+- Prompt engineering and context engineering
+- Browser automation with Playwright and Selenium
+- MCP-based integrations and tool-using assistants
+- Building dependable full-stack applications
+
+---
+
+## `06 / Let's Connect`
+
+<div align="center">
+
+<a href="mailto:kanchan.mansi2003@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://www.linkedin.com/in/mansi-kanchan-7924b0196">
+  <img src="https://img.shields.io/badge/LinkedIn-Mansi_Kanchan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/mansikanchan2003">
+  <img src="https://img.shields.io/badge/GitHub-mansikanchan2003-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<br/><br/>
+
+*Curious by nature. Building with purpose. Improving with every iteration.*
+
+</div>
