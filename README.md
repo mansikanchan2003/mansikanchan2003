@@ -17,7 +17,7 @@
   </a>
 </p>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&pause=1100&color=A78BFA&center=true&vCenter=true&width=700&lines=AI+%26+Automation;Python+%7C+FastAPI+%7C+LLM+Workflows;Full-Stack+Development;Prompt+Engineering;Always+Building+%26+Learning)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&pause=1100&color=F87171&center=true&vCenter=true&width=700&lines=AI+%26+Automation;Python+%7C+FastAPI+%7C+LLM+Workflows;Full-Stack+Development;Prompt+Engineering;Always+Building+%26+Learning)](https://git.io/typing-svg)
 
 </div>
 
@@ -25,12 +25,12 @@
 
 ## `01 / About Me`
 
-Hey! I'm **Mansi**, a Computer Science & Engineering graduate (July 2026) interested in building useful products at the intersection of **software engineering, AI, and automation**.
+Hey! I'm **Mansi**, a Computer Science & Engineering graduate (July 2026) building useful products at the intersection of **software engineering, AI, and automation**.
 
-- Currently working in **AI automation at Eko**.
-- Interested in agentic workflows, LLM-powered applications, and browser automation.
-- Comfortable moving between backend logic, frontend experiences, APIs, and integrations.
-- I value practical solutions, clean implementation, and learning by building.
+- 🤖 Currently working in **AI automation at Eko**, building **DISHA** — agentic workflows for hyperlocal acquisition and WhatsApp campaigns.
+- 🧠 Interested in LLM-powered applications, multi-agent systems, and browser automation.
+- 🛠️ Comfortable moving between backend logic, frontend experiences, APIs, and integrations.
+- 🌱 I value practical solutions, clean implementation, and learning by building.
 
 ---
 
@@ -49,8 +49,8 @@ Hey! I'm **Mansi**, a Computer Science & Engineering graduate (July 2026) intere
 
 **AI, Backend & Frameworks**
 
-![AI Automation](https://img.shields.io/badge/AI_Automation-7C3AED?style=flat-square)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8B5CF6?style=flat-square)
+![AI Automation](https://img.shields.io/badge/AI_Automation-DC2626?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-EF4444?style=flat-square)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -70,6 +70,17 @@ Hey! I'm **Mansi**, a Computer Science & Engineering graduate (July 2026) intere
 ---
 
 ## `03 / Selected Projects`
+
+<table>
+  <tr>
+    <td valign="top">
+      <h3>🛰️ DISHA — Data Intelligence System for Hyperlocal Acquisition</h3>
+      <p>Hyperlocal business discovery, WhatsApp campaigns and multilingual onboarding in one workspace — built and productised at Eko.</p>
+      <p><strong>Built with:</strong> FastAPI · PostgreSQL · React · WhatsApp Cloud API</p>
+      <a href="https://github.com/mansikanchan2003/G-Map-Data-Scraper">View repository ↗</a>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
@@ -118,7 +129,7 @@ Hey! I'm **Mansi**, a Computer Science & Engineering graduate (July 2026) intere
 
 <p align="center">
   <a href="https://github.com/mansikanchan2003?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Repositories-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"/>
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-DC2626?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"/>
   </a>
 </p>
 
@@ -128,22 +139,25 @@ Hey! I'm **Mansi**, a Computer Science & Engineering graduate (July 2026) intere
 
 <div align="center">
 
+<img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mansikanchan2003&theme=date_night" alt="Profile details"/>
+
+<br/>
+
 <a href="https://github.com/mansikanchan2003">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=mansikanchan2003&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=2DD4BF&text_color=E6EDF3&rank_icon=github" alt="GitHub stats"/>
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mansikanchan2003&theme=date_night" alt="GitHub stats"/>
 </a>
 <a href="https://github.com/mansikanchan2003">
-  <img height="175" src="https://streak-stats.demolab.com?user=mansikanchan2003&hide_border=true&background=0D1117&ring=A78BFA&fire=2DD4BF&currStreakLabel=C4B5FD&sideLabels=E6EDF3&dates=8B949E" alt="GitHub contribution streak"/>
+  <img height="175" src="https://streak-stats.demolab.com?user=mansikanchan2003&hide_border=true&background=170F0C&ring=F87171&fire=F97316&currStreakLabel=FCA5A5&currStreakNum=FFFFFF&sideLabels=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="GitHub contribution streak"/>
 </a>
 
 <br/>
 
 <a href="https://github.com/mansikanchan2003">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mansikanchan2003&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=C4B5FD&text_color=E6EDF3" alt="Most used languages"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mansikanchan2003&theme=date_night" alt="Repositories per language"/>
 </a>
-
-<br/>
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=mansikanchan2003&bg_color=0D1117&color=C4B5FD&line=2DD4BF&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph"/>
+<a href="https://github.com/mansikanchan2003">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mansikanchan2003&theme=date_night" alt="Most committed language"/>
+</a>
 
 </div>
 
@@ -151,11 +165,11 @@ Hey! I'm **Mansi**, a Computer Science & Engineering graduate (July 2026) intere
 
 ## `05 / Currently Exploring`
 
-- Agentic AI systems and reliable LLM workflows
-- Prompt engineering and context engineering
-- Browser automation with Playwright and Selenium
-- MCP-based integrations and tool-using assistants
-- Building dependable full-stack applications
+- 🤖 Agentic AI systems and reliable LLM workflows
+- 🧩 Prompt engineering and context engineering
+- 🌐 Browser automation with Playwright and Selenium
+- 🔌 MCP-based integrations and tool-using assistants
+- 🏗️ Building dependable full-stack applications
 
 ---
 
