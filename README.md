@@ -94,7 +94,7 @@ Hey! I'm **Mansi**, a Computer Science & Engineering graduate (July 2026) buildi
       <h3>📊 NADIA</h3>
       <p>Network Analytics, Digital Intelligence & Advertising — a social analytics application for bringing campaign and engagement insights into one workspace.</p>
       <p><strong>Built with:</strong> React · JavaScript · Analytics</p>
-      <a href="https://github.com/mansikanchan2003/NADIA">View repository ↗</a>
+      <a href="https://github.com/Eko-Indev-Team/eko-social-analytics">View repository ↗</a>
     </td>
   </tr>
   <tr>
